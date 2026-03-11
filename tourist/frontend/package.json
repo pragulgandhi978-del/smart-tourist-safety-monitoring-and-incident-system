@@ -1,0 +1,12 @@
+{
+  "name": "smart-tourist-safety-system-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Smart Tourist Safety System",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "keywords": ["tourist", "safety", "incident"],
+  "author": "Ragul Gandhi",
+  "license": "Educational"
+}
